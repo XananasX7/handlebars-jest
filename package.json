@@ -34,5 +34,9 @@
   },
   "dependencies": {
     "node-cache": "^5.1.2"
-  }
+  },
+  "bugs": {
+    "url": "https://github.com/scitech/handlebars-jest/issues"
+  },
+  "homepage": "https://github.com/scitech/handlebars-jest#readme"
 }
